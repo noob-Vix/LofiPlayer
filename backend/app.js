@@ -1,6 +1,5 @@
-const express = require('express');
-const stationRouter = require('./routers/Stations.routes.js');
-
+import express from 'express';
+import stationRouter from './routers/Stations.routes.js';
 const app = express();
 const PORT = 3000;
 
